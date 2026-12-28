@@ -3,7 +3,7 @@ on:
   workflow_dispatch:   # triggered by cron-job.org (GitHub's own cron is too late)
     inputs:
       mode:
-        description: "full = 9:15 report | alert = hourly alerts + paper trading | backtest = history test | variants = rule-variant test | orb = strategy C test | hrr = strategy D test | paper = paper-trading summary"
+        description: "full = 9:15 report | alert = hourly paper-trade follow-up (A) | backtest = history test | variants = rule-variant test | orb = strategy C test | hrr = strategy D test | paper = paper-trading summary"
         required: false
         default: "full"
       days:
@@ -61,7 +61,7 @@ jobs:
           ANGEL_CLIENT_CODE: ${{ secrets.ANGEL_CLIENT_CODE }}
           ANGEL_PIN: ${{ secrets.ANGEL_PIN }}
           ANGEL_TOTP_SECRET: ${{ secrets.ANGEL_TOTP_SECRET }}
-      - name: Hourly Elliott alert + paper trading
+      - name: Hourly paper-trade follow-up (A)
         if: steps.win.outputs.ok == 'true' && inputs.mode == 'alert'
         run: python ew_alert.py ${{ inputs.force == 'true' && '--force' || '' }}
         env:
