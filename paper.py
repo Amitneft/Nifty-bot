@@ -18,7 +18,7 @@ from backtest import A_SWING_MAX, PER_TRADE, SWING_MAX, net_pct, run_trade
 
 STATE = "paper_trades.json"
 VERSION = 2
-STRATS = ("A", "B")
+STRATS = ("A",)       # B (Elliott Wave) removed from live trading; old B books in the file are ignored
 MODES = ("intraday", "swing")
 NAME = {"A": "A: टॉप गेनर/लूज़र + volume", "B": "B: Elliott Wave"}
 LABEL = {"intraday": "इंट्राडे", "swing": "स्विंग"}
@@ -162,7 +162,7 @@ def summary(st):
                        + "\n```")
     if not total:
         out.append("_अभी तक कोई पेपर ट्रेड खुला ही नहीं, इसलिए सब 0 है। ट्रेड तब खुलता है जब सच में कोई "
-                   "टॉप गेनर/लूज़र आइडिया (A) या Elliott TRADE अलर्ट (B) फ़िल्टर पास करके आए।_")
+                   "टॉप गेनर/लूज़र आइडिया (A) शर्तें पास करके आए।_")
     out.append("_यह असली पैसे का ट्रेड नहीं, सिर्फ़ परख है: हर ट्रेड ₹1000 का, खर्च 0.10%। "
                "केवल जानकारी, निवेश सलाह नहीं।_")
     return "\n".join(out)
@@ -176,4 +176,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-  
