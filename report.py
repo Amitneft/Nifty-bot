@@ -1,5 +1,5 @@
 """Morning report, 09:15 IST. Two completely separate blocks, same strategy in each:
-  BLOCK 1 - Nifty 50      : heat map, sector heat, top gainers / losers, trade ideas, Elliott Wave
+  BLOCK 1 - Nifty 50      : heat map, sector heat, top gainers / losers, trade ideas
   BLOCK 2 - Nifty Next 50 : the same five things for the Next 50 stocks and their index
 Works with the existing bot.py / ew_scan.py without editing them.   python report.py [--dry] [--force]
 """
@@ -312,39 +312,6 @@ def main():
             except BaseException as e:
                 print(f"{g['title']} heat map failed: {e!r}", file=sys.stderr)
 
-    # ================= PHASE 2: Elliott Wave (slower: 100 stocks of hourly candles)
-    data = results = vols = None
-    try:
-        if yf is None:
-            raise RuntimeError("yfinance not installed")
-        data = load_ew(now)
-        if len(data) < 40:
-            raise RuntimeError(f"only {len(data)} symbols loaded")
-        results = {n: best_count(df) for n, df in data.items()}
-        vols = {n: filters.slot_ratio(df) for n, df in data.items()}
-    except BaseException as e:
-        print(f"Elliott data failed: {e!r}", file=sys.stderr)
-
-    for g, gs, grows, idx in blocks:
-        if results:
-            try:
-                gctx = group_ctx(grows) if grows else None
-                gres = {}
-                for k, v in results.items():
-                    if k in gs or k == g["idx_name"]:
-                        sec = gctx["sector"].get(SECTOR_OF.get(k)) if gctx else None
-                        gres[k] = filters.judge(k, v, vols[k], len(data[k]) - 1, nifty_chg, sec)
-                summary, stocks = ew_summary(g, gres, idx, now, gctx, nifty_chg)
-                out_text(summary, dry)
-                for nm in chart_names_for(g, gres, stocks):
-                    c = gres[nm]
-                    cap = (filters.caption(nm, c, gctx) if c["valid"]
-                           else f"📊 {nm} — {c['side']} गिनती: अभी entry नहीं।\nकारण: {c['fails'][0] if c['fails'] else '-'}")
-                    out_photo(chart_png(nm, data[nm], c, now), cap, dry, "ew_" + nm.replace(" ", "_").replace("&", "n"))
-            except BaseException as e:
-                print(f"{g['title']} Elliott block failed: {e!r}", file=sys.stderr)
-
 
 if __name__ == "__main__":
     main()
-      
