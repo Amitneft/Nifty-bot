@@ -4,11 +4,37 @@
  "per_trade": 1000.0,
  "books": {
   "A_intraday": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "POWERGRID",
+     "side": "SHORT",
+     "entry": 264.8,
+     "stop": 266.1,
+     "t1": 262.15,
+     "t2": 262.15,
+     "sig_time": "2026-12-28T09:16:44.665702+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    }
+   ],
    "closed": []
   },
   "A_swing": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "POWERGRID",
+     "side": "SHORT",
+     "entry": 264.8,
+     "stop": 266.1,
+     "t1": 262.15,
+     "t2": 262.15,
+     "sig_time": "2026-12-28T09:16:44.665702+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    }
+   ],
    "closed": []
   },
   "B_intraday": {
