@@ -4,7 +4,20 @@
  "per_trade": 1000.0,
  "books": {
   "A_intraday": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "TATACONSUM",
+     "side": "SHORT",
+     "entry": 1074.6,
+     "stop": 1079.95,
+     "t1": 1063.85,
+     "t2": 1063.85,
+     "sig_time": "2026-12-29T09:16:35.057808+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    }
+   ],
    "closed": [
     {
      "name": "POWERGRID",
@@ -20,7 +33,20 @@
    ]
   },
   "A_swing": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "TATACONSUM",
+     "side": "SHORT",
+     "entry": 1074.6,
+     "stop": 1079.95,
+     "t1": 1063.85,
+     "t2": 1063.85,
+     "sig_time": "2026-12-29T09:16:35.057808+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    }
+   ],
    "closed": [
     {
      "name": "POWERGRID",
