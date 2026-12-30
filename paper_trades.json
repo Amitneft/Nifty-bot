@@ -4,7 +4,44 @@
  "per_trade": 1000.0,
  "books": {
   "A_intraday": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "INDIGO",
+     "side": "LONG",
+     "entry": 5398.0,
+     "stop": 5371.0,
+     "t1": 5452.0,
+     "t2": 5452.0,
+     "sig_time": "2026-12-30T09:16:35.801176+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "BAJAJFINSV",
+     "side": "LONG",
+     "entry": 1845.9,
+     "stop": 1836.65,
+     "t1": 1864.35,
+     "t2": 1864.35,
+     "sig_time": "2026-12-30T09:16:35.801176+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "AMBUJACEM",
+     "side": "LONG",
+     "entry": 337.85,
+     "stop": 336.15,
+     "t1": 341.25,
+     "t2": 341.25,
+     "sig_time": "2026-12-30T09:16:35.801176+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    }
+   ],
    "closed": [
     {
      "name": "POWERGRID",
@@ -42,7 +79,44 @@
    ]
   },
   "A_swing": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "INDIGO",
+     "side": "LONG",
+     "entry": 5398.0,
+     "stop": 5371.0,
+     "t1": 5452.0,
+     "t2": 5452.0,
+     "sig_time": "2026-12-30T09:16:35.801176+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "BAJAJFINSV",
+     "side": "LONG",
+     "entry": 1845.9,
+     "stop": 1836.65,
+     "t1": 1864.35,
+     "t2": 1864.35,
+     "sig_time": "2026-12-30T09:16:35.801176+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "AMBUJACEM",
+     "side": "LONG",
+     "entry": 337.85,
+     "stop": 336.15,
+     "t1": 341.25,
+     "t2": 341.25,
+     "sig_time": "2026-12-30T09:16:35.801176+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    }
+   ],
    "closed": [
     {
      "name": "POWERGRID",
