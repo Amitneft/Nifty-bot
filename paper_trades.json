@@ -40,6 +40,78 @@
      "sig_time": "2026-12-31T09:16:33.942173+05:30",
      "mode": "intraday",
      "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "KOTAKBANK",
+     "side": "LONG",
+     "entry": 513.85,
+     "stop": 511.3,
+     "t1": 519.0,
+     "t2": 519.0,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "ICICIBANK",
+     "side": "LONG",
+     "entry": 1634.9,
+     "stop": 1626.75,
+     "t1": 1651.25,
+     "t2": 1651.25,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "JSWSTEEL",
+     "side": "LONG",
+     "entry": 1303.9,
+     "stop": 1297.4,
+     "t1": 1316.95,
+     "t2": 1316.95,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "POLYCAB",
+     "side": "LONG",
+     "entry": 7299.5,
+     "stop": 7263.0,
+     "t1": 7372.5,
+     "t2": 7372.5,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "HINDZINC",
+     "side": "LONG",
+     "entry": 531.95,
+     "stop": 529.3,
+     "t1": 537.25,
+     "t2": 537.25,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "BRITANNIA",
+     "side": "LONG",
+     "entry": 4591.0,
+     "stop": 4568.05,
+     "t1": 4636.9,
+     "t2": 4636.9,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "intraday",
+     "size": 1000.0
     }
    ],
    "closed": [
@@ -157,6 +229,78 @@
      "t1": 186.55,
      "t2": 186.55,
      "sig_time": "2026-12-31T09:16:33.942173+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "KOTAKBANK",
+     "side": "LONG",
+     "entry": 513.85,
+     "stop": 511.3,
+     "t1": 519.0,
+     "t2": 519.0,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "ICICIBANK",
+     "side": "LONG",
+     "entry": 1634.9,
+     "stop": 1626.75,
+     "t1": 1651.25,
+     "t2": 1651.25,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "JSWSTEEL",
+     "side": "LONG",
+     "entry": 1303.9,
+     "stop": 1297.4,
+     "t1": 1316.95,
+     "t2": 1316.95,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "POLYCAB",
+     "side": "LONG",
+     "entry": 7299.5,
+     "stop": 7263.0,
+     "t1": 7372.5,
+     "t2": 7372.5,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "HINDZINC",
+     "side": "LONG",
+     "entry": 531.95,
+     "stop": 529.3,
+     "t1": 537.25,
+     "t2": 537.25,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "BRITANNIA",
+     "side": "LONG",
+     "entry": 4591.0,
+     "stop": 4568.05,
+     "t1": 4636.9,
+     "t2": 4636.9,
+     "sig_time": "2026-12-31T09:20:40.183770+05:30",
      "mode": "swing",
      "size": 1000.0
     }
