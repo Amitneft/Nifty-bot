@@ -4,7 +4,32 @@
  "per_trade": 1000.0,
  "books": {
   "A_intraday": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "SBILIFE",
+     "side": "SHORT",
+     "entry": 1705.1,
+     "stop": 1713.65,
+     "t1": 1688.05,
+     "t2": 1688.05,
+     "sig_time": "2027-01-01T09:16:33.578730+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "VEDL",
+     "side": "SHORT",
+     "entry": 226.65,
+     "stop": 227.75,
+     "t1": 224.35,
+     "t2": 224.35,
+     "sig_time": "2027-01-01T09:16:33.578730+05:30",
+     "mode": "intraday",
+     "size": 1000.0
+    }
+   ],
    "closed": [
     {
      "name": "POWERGRID",
@@ -207,7 +232,32 @@
    ]
   },
   "A_swing": {
-   "open": [],
+   "open": [
+    {
+     "strat": "A",
+     "name": "SBILIFE",
+     "side": "SHORT",
+     "entry": 1705.1,
+     "stop": 1713.65,
+     "t1": 1688.05,
+     "t2": 1688.05,
+     "sig_time": "2027-01-01T09:16:33.578730+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    },
+    {
+     "strat": "A",
+     "name": "VEDL",
+     "side": "SHORT",
+     "entry": 226.65,
+     "stop": 227.75,
+     "t1": 224.35,
+     "t2": 224.35,
+     "sig_time": "2027-01-01T09:16:33.578730+05:30",
+     "mode": "swing",
+     "size": 1000.0
+    }
+   ],
    "closed": [
     {
      "name": "POWERGRID",
